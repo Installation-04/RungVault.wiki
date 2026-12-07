@@ -9,6 +9,7 @@ RungVault is a self-hosted vault for industrial automation backups (PLCs, HMIs, 
 | [About](About) | What RungVault is and is not, status and license |
 | [Installation](Installation) | Run the Server edition (Docker, or a Linux host or LXC container with the install wizard) or the Windows app, or from source |
 | [User guide](User-guide) | A tour of the application, with screenshots |
+| [Licensing](Licensing) | Evaluation, license states, limits, activation (also offline) |
 | [Backup and restore](Backup-and-restore) | Archives, encryption, restore, schedule |
 | [Concepts](Concepts) | Hierarchy, versions, states, deduplication |
 | [Configuration](Configuration) | Settings and data locations |

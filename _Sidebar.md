@@ -3,6 +3,7 @@
 - [About](About)
 - [Installation](Installation)
 - [User guide](User-guide)
+- [Licensing](Licensing)
 - [Backup and restore](Backup-and-restore)
 - [Concepts](Concepts)
 - [Configuration](Configuration)
